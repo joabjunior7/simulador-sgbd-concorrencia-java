@@ -1,6 +1,6 @@
-﻿# Simulador de Concorrência e Transações em SGBD
+﻿# Simulador de Concorrência e Transações em SGBD (2022)
 
-Projeto desenvolvido em Java para a disciplina de **Sistemas Operacionais / Bancos de Dados** durante a graduação em **Ciência da Computação**.
+Projeto desenvolvido em **2022** para a disciplina de **Sistemas Operacionais / Bancos de Dados** durante o curso de **Bacharelado em Ciência da Computação**.
 
 A aplicação simula os mecanismos internos de um **Sistema Gerenciador de Banco de Dados (SGBD)** no tratamento de transações concorrentes sobre múltiplas tabelas, aplicando conceitos de *multithreading*, filas FIFO e controle de concorrência com bloqueios de leitura/escrita (*Read/Write Locks*).
 
